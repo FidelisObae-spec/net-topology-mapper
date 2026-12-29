@@ -1,0 +1,9 @@
+# SYNTHETIC SAMPLE DATA - invented LLDP neighbours for this repo, not a real network
+local_device,local_port,remote_device,remote_port,protocol
+CORE-SW1,Gi1/0/1,DIST-SW1,Gi0/1,lldp
+DIST-SW1,Gi0/1,CORE-SW1,Gi1/0/1,lldp
+CORE-SW1,Gi1/0/2,EDGE-RTR1,Gi0/0,lldp
+EDGE-RTR1,Gi0/0,CORE-SW1,Gi1/0/2,lldp
+DIST-SW1,Gi0/2,EDGE-SW1,Gi0/1,lldp
+CORE-SW1,Gi1/0/24,PRINTER-01,eth0,lldp
+CORE-SW1,Gi1/0/1,DIST-SW1,Gi0/1,lldp
